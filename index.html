@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lu.Dev | Cyber-Editorial Portfolio</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <!-- 1. THEME TRANSITION LOADER (Siang/Malam) -->
+    <div class="theme-overlay">
+        <div class="theme-loader"></div>
+    </div>
+
+    <!-- 2. INITIAL 3D BOOK LOADER -->
+    <div class="loader-wrapper">
+        <span class="loader"></span>
+    </div>
+
+    <!-- 3. INTERACTIVE PARTICLE CANVAS -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- 4. FLUID CUSTOM CURSOR -->
+    <div class="fluid-cursor"></div>
+
+    <!-- 5. AMBIENT GLOW -->
+    <div class="aurora-glow"></div>
+
+    <!-- ========================================== -->
+    <!-- NAVIGATION (SPA)                           -->
+    <!-- ========================================== -->
+    <nav>
+        <ul>
+            <li><a href="#" class="nav-link active" data-target="work">Work <span class="badge">/</span></a></li>
+            <li><a href="#" class="nav-link" data-target="about">About</a></li>
+            <li><a href="#" class="nav-link" data-target="project">Project</a></li>
+            <li><a href="#" class="nav-link" data-target="contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- ========================================== -->
+    <!-- HALAMAN 1: WORK (Fusion Hero Section)      -->
+    <!-- ========================================== -->
+    <main id="work" class="page active">
+        <header class="hero-fusion">
+            
+            <!-- Tipografi Raksasa ala Haoqi -->
+            <div class="hero-text-massive scroll-reveal">
+                <h1>I BRING<br><span class="outline-title">LOGIC & TASTE</span><br>TO DIGITAL WORK</h1>
+            </div>
+
+            <!-- Glassmorphism Card ala Faris Edrik -->
+            <div class="glass-profile-card scroll-reveal" style="transition-delay: 0.2s;">
+                <div class="avatar-box">
+                    <!-- Ganti src ini dengan link foto lu -->
+                    <img src="./media/pp.png" alt="Profile Picture">
+                </div>
+                <div class="profile-info">
+                    <h3>Hi, I'm zzuhdamn.</h3>
+                    <p>Membangun ekosistem digital yang solid dan merancang pengalaman visual yang imersif dari sudut pandang yang berbeda.</p>
+                </div>
+            </div>
+
+        </header>
+    </main>
+
+    <!-- ========================================== -->
+    <!-- HALAMAN 2: ABOUT                           -->
+    <!-- ========================================== -->
+    <main id="about" class="page">
+        <header class="hero">
+            <h1>The <span class="accent-text">Dual</span> Persona.</h1>
+            <p>Logika seorang IT Programmer, digabung dengan insting seorang Creative Hub Director.</p>
+        </header>
+
+        <section class="notes-container">
+            <div class="note-card static-card">
+                <div class="note-icon" style="background-color: #a0c4ff; color: #003049;">💻</div>
+                <div class="note-content">
+                    <h3>IT Programmer</h3>
+                    <p>Fokus di eksekusi teknis dan JavaScript. Dari membangun UI interaktif di web, manipulasi DOM, sampai meracik script kustom untuk add-ons engine game. Buat gw, kode yang bagus itu nggak cuma jalan, tapi efisien dan ringan.</p>
+                </div>
+            </div>
+            <div class="note-card static-card">
+                <div class="note-icon" style="background-color: #ffcbf2; color: #7209b7;">🎨</div>
+                <div class="note-content">
+                    <h3>Creative Hub</h3>
+                    <p>Fokus di storytelling visual. Gw menguasai seni merancang prompt AI tingkat lanjut buat generate aset berkualitas, membangun storyboard POV, dan menentukan parameter estetika karakter (seperti style chibi) biar karya punya "nyawa".</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========================================== -->
+    <!-- HALAMAN 3: PROJECT                         -->
+    <!-- ========================================== -->
+    <main id="project" class="page">
+        <header class="hero">
+            <h1>My <span class="accent-text">Playground.</span></h1>
+            <p>Arsip eksplorasi, side-project, dan eksperimen dari ranah code sampai visual directing.</p>
+        </header>
+
+        <section class="notes-container">
+            <a href="#" class="note-card">
+                <div class="note-content">
+                    <h3>Actions & Stuff Integration</h3>
+                    <p>Eksperimen integrasi behavioral add-on pada engine game mobile (Pocket Edition). Mengatur custom animation dan logic behavior tanpa merusak base-game. Super technical tapi fun!</p>
+                </div>
+                <div class="note-icon" style="background-color: #ffe5b4; color: #ff8c00;">📦</div>
+            </a>
+            <a href="#" class="note-card">
+                <div class="note-content">
+                    <h3>The Fu Nuonuo Cinematic Sequence</h3>
+                    <p>Project directing AI berlapis. Fokus pada pembuatan script video First-Person Perspective (POV), menentukan aspect ratio, dan mengunci konsistensi lighting buat karakter spesifik.</p>
+                </div>
+                <div class="note-icon" style="background-color: #d8bbff; color: #5a189a;">🎥</div>
+            </a>
+            <a href="#" class="note-card">
+                <div class="note-content">
+                    <h3>64x64 Avatar Mapper</h3>
+                    <p>Membangun sistem template generator presisi untuk memetakan custom skin 2D PNG ke dalam model karakter 3D secara akurat.</p>
+                </div>
+                <div class="note-icon" style="background-color: #bbf7d0; color: #166534;">📐</div>
+            </a>
+        </section>
+    </main>
+
+    <!-- ========================================== -->
+    <!-- HALAMAN 4: CONTACT                         -->
+    <!-- ========================================== -->
+    <main id="contact" class="page">
+        <header class="hero">
+            <h1>Say <span class="accent-text">Hello.</span></h1>
+            <p>Tertarik buat kolaborasi, bahas ide kreatif, atau butuh bantuan teknis? Drop pesan lu di bawah.</p>
+        </header>
+
+        <section class="notes-container">
+            <form class="sean-form">
+                <div class="input-group">
+                    <label>Nama Lu</label>
+                    <input type="text" placeholder="John Doe" required>
+                </div>
+                <div class="input-group">
+                    <label>Email Lu</label>
+                    <input type="email" placeholder="john@example.com" required>
+                </div>
+                <div class="input-group">
+                    <label>Pesan</label>
+                    <textarea rows="5" placeholder="Mau bikin project gila apa nih?" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Kirim Pesan ✨</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- ========================================== -->
+    <!-- FOOTER & THEME TOGGLE                      -->
+    <!-- ========================================== -->
+    <footer>
+        <div class="footer-content">
+            <p>© 2026 ZZUH.D // System Active</p>
+            <div class="theme-toggle">🌙</div>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
